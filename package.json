@@ -1,0 +1,72 @@
+{
+  "name": "skarbitra-trader",
+  "version": "1.1.3",
+  "description": "Non-custodial official-SDK execution CLI, TypeScript SDK & 24/7 NegRisk auto-arb engine for Polymarket CLOB V2 (pUSD), Solana Jupiter Swap V2, Pump.fun/PumpSwap & Relay Cross-Chain Bridges",
+  "license": "MIT",
+  "author": "SK Data Labs <stefankach@gmail.com> (https://skdatalabs.com)",
+  "homepage": "https://trade.skdatalabs.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stayfinmatch/skarbitra-trader-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Stayfinmatch/skarbitra-trader-cli/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "skarbitra-trader": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "tsc && node --input-type=module -e \"import { chmodSync } from 'node:fs'; chmodSync('./dist/cli.js', 0o755);\"",
+    "typecheck": "tsc --noEmit",
+    "start": "node ./dist/cli.js",
+    "selftest": "node ./dist/selftest.js",
+    "prepublishOnly": "npm run build && npm run selftest"
+  },
+  "keywords": [
+    "polymarket",
+    "clob-v2",
+    "pusd",
+    "negrisk",
+    "arbitrage",
+    "solana",
+    "jupiter",
+    "pumpfun",
+    "pumpswap",
+    "relay",
+    "non-custodial",
+    "ai-agent",
+    "mcp"
+  ],
+  "dependencies": {
+    "@polymarket/client": "0.24.0",
+    "@pump-fun/pump-sdk": "4.3.2",
+    "@relay-protocol/settlement-sdk": "0.0.165",
+    "@solana/spl-token": "0.4.13",
+    "@solana/web3.js": "~1.98.4",
+    "bn.js": "^5.2.2",
+    "viem": "2.58.15"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.6",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
