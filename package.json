@@ -60,7 +60,7 @@
     "@pump-fun/pump-sdk": "4.3.2",
     "@relay-protocol/settlement-sdk": "0.0.165",
     "@solana/spl-token": "0.4.13",
-    "@solana/web3.js": "~1.98.4",
+    "@solana/web3.js": "~3.2.1",
     "bn.js": "^5.2.2",
     "viem": "2.58.15"
   },
