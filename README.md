@@ -2,6 +2,9 @@
 
 [![npm version](https://img.shields.io/npm/v/skarbitra-trader?color=0ea5e9&label=npm)](https://www.npmjs.com/package/skarbitra-trader)
 [![Companion Zero-Key MCP](https://img.shields.io/npm/v/skarbitra-mcp?color=10b981&label=skarbitra-mcp)](https://www.npmjs.com/package/skarbitra-mcp)
+[![Glama MCP Grade A](https://glama.ai/mcp/servers/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template/badges/score.svg)](https://glama.ai/mcp/servers/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template)
+[![Glama TDQS A 4.4](https://tdqs.dev/reports/q3hucz380o/badge.svg)](https://tdqs.dev/reports/q3hucz380o)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-v1.2.2-8b5cf6)](https://registry.modelcontextprotocol.io/v0/servers?search=Stayfinmatch)
 [![Base ERC-8004 #1234420](https://img.shields.io/badge/Base_ERC--8004-%231234420-10b981)](https://8004scan.io/agents/base/1234420)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
@@ -16,6 +19,8 @@
 
 <!-- SKDL_TDQS_CLAUDE_PLUGIN_START -->
 ## Companion Zero-Key MCP Discovery & Claude Code Plugin (`skarbitra-mcp@1.2.2`)
+
+<p><a href="https://glama.ai/mcp/servers/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template"><img width="380" height="200" src="https://glama.ai/mcp/servers/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template/badges/card.svg" alt="SKArbitra Companion MCP — Glama Grade A" /></a></p>
 
 Pair `skarbitra-trader` (local OS Keychain / `0600` official-SDK signer) with our `0`-dependency, `0`-key intelligence & unsigned-order MCP server (`skarbitra-mcp@1.2.2` / `https://trade.skdatalabs.com/mcp`):
 
