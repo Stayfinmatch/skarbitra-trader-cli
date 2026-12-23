@@ -1,0 +1,24 @@
+{
+  "name": "skarbitra-trader",
+  "displayName": "SKArbitra Trader \u2014 Local Official-SDK Execution Skills & Zero-Key MCP",
+  "version": "1.1.3",
+  "description": "Venue-specific trading skills for Polymarket CLOB V2 (pUSD), NegRisk Dutch-book arbitrage, Pump.fun Token-2022 anti-rug, Solana Jupiter V2, and 7-chain EVM Velora/KyberSwap/Relay swaps.",
+  "author": {
+    "name": "Stefan Kachevskii (SK Data Labs)",
+    "email": "stefankach@gmail.com",
+    "url": "https://github.com/Stayfinmatch"
+  },
+  "homepage": "https://trade.skdatalabs.com",
+  "repository": "https://github.com/Stayfinmatch/skarbitra-trader-cli",
+  "license": "MIT",
+  "keywords": [
+    "polymarket",
+    "clob-v2",
+    "negrisk",
+    "arbitrage",
+    "pumpfun",
+    "jupiter-v2",
+    "solana",
+    "defi"
+  ]
+}

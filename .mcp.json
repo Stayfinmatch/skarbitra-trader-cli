@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "skarbitra": {
+      "type": "http",
+      "url": "https://trade.skdatalabs.com/mcp"
+    }
+  }
+}
