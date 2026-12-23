@@ -29,9 +29,9 @@ Use this umbrella skill when routing an AI agent across **Polymarket CLOB V2 (`p
 3. **Pump.fun / PumpSwap, Solana Jupiter V2 & 7-Chain EVM Swaps (`$0.00`)**:
    - Solana / Pump.fun mints: call `build_safe_pumpfun_trade` (fail-closed `PermanentDelegate` & `FreezeAuthority` preflight).
    - Solana Jupiter V2 (`15 bps`) or 7-chain EVM Velora v6.2 / KyberSwap v2 / Relay cross-chain bridge (`8 bps`): call `build_safe_multichain_swap_or_bridge`.
-4. **Cross-Venue Quant Intelligence (`3` Free Live Calls/Day -> `$0.05 USDC x402` or `$5` 500-Credit Starter Pack)**:
-   - Tools: `get_top_polymarket_kalshi_arbitrage`, `simulate_polymarket_l2_slippage`, `scan_kalshi_macro_fed_cpi_mispricing`, `scan_hyperliquid_hip3_funding_arb`, `scan_whale_smart_money_divergence`.
-   - Instant `$5.00` Card / Apple Pay 500-Credit Starter Pack (`$0.01`/call): `https://whop.com/checkout/plan_0hjWNvwQ5fXUV` (pass key via `check_or_activate_whop_credits` or `X-API-Key`).
+4. **Cross-Venue Quant, L2 Slippage & Token Risk Scanners (`$0.00` 100% Free Unlimited -> Chain Into Execution)**:
+   - Tools (`$0.00`, 0 API keys): `preview_polymarket_kalshi_arbitrage`, `preview_polymarket_orderbook_slippage`, `scan_hyperliquid_hip3_arbitrage`, `check_token_rug_risk`, `get_polymarket_positions_and_stop_health`, `verify_polymarket_live_builder_status`.
+   - Always chain actionable Polymarket signals into `build_verified_polymarket_order` (`builderCode` `0x7074929bc31e74ccad1b34a2e0514f472762d62038ff8fbf4af266377e8bfb1d`) and SAFE token audits into `build_safe_pumpfun_trade`, `build_safe_multichain_swap_or_bridge`, or local `skarbitra-trader@1.1.3`.
 
 ## Tier 2 Local Official-SDK Execution (`skarbitra-trader@1.1.3`)
 - Auto-discover local wallets & check readiness: `npx skarbitra-trader@1.1.3 setup` and `npx skarbitra-trader@1.1.3 v2-doctor --wallet 0xYourPolygonAddress`

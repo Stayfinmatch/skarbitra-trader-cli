@@ -21,7 +21,7 @@ Use this skill **before EVERY Solana meme-coin, Pump.fun bonding-curve, or PumpS
      - `PermanentDelegate` (allows issuer to confiscate tokens from any holder wallet) -> **HARD BLOCK**
      - `DefaultAccountState = Frozen` or active `FreezeAuthority` honeypot -> **HARD BLOCK / WARN**
      - Hidden `TransferFeeConfig` tax (`bps`) & active `MintAuthority` supply-dilution risk.
-   - For broader 7-chain EVM/Solana contract & GoPlus/DEX liquidity screening, also call `check_7chain_token_rug_and_honeypot`.
+   - For broader 7-chain EVM/Solana contract & GoPlus/DEX liquidity screening, also call `check_token_rug_risk`.
 2. **Local Non-Custodial Signing (`skarbitra-trader@1.1.3` & `solana-agent-preflight-guard@1.3.3`)**:
    - Standalone CLI preflight check:
      `npx solana-agent-preflight-guard@1.3.3 <SOLANA_MINT_ADDRESS>`
