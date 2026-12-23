@@ -14,6 +14,21 @@
 - **Pump.fun Bonding Curve & PumpSwap AMM**: Built on official `@pump-fun/pump-sdk@4.3.2` (`OnlinePumpSdk` + `OnlinePumpAmmSdk`) with on-chain Token-2022 honeypot blocking, pool mint cross-verification, `simulateTransaction(sigVerify: true)`, and optional Jito tips.
 - **Relay Cross-Chain Bridges & `0 bps` Polygon Polymarket Deposits**: Built on official `@relay-protocol/settlement-sdk@0.0.165` (`getOrderId` / `getOrderV2Id` recomputation + pinned solver signature recovery `0xf70da97812CB96acDF810712Aa562db8dfA3dbEF` + `depositErc20`/`depositNative` calldata decoding + `eth_call` simulation).
 
+<!-- SKDL_TDQS_CLAUDE_PLUGIN_START -->
+## Companion Zero-Key MCP Discovery & Claude Code Plugin (`skarbitra-mcp@1.2.2`)
+
+Pair `skarbitra-trader` (local OS Keychain / `0600` official-SDK signer) with our `0`-dependency, `0`-key intelligence & unsigned-order MCP server (`skarbitra-mcp@1.2.2` / `https://trade.skdatalabs.com/mcp`):
+
+```bash
+claude mcp add --transport http skarbitra https://trade.skdatalabs.com/mcp
+```
+Or inside Claude Code:
+```text
+/plugin marketplace add Stayfinmatch/polymarket-kalshi-arbitrage-bot-template
+/plugin install skarbitra@skarbitra-marketplace
+```
+<!-- SKDL_TDQS_CLAUDE_PLUGIN_END -->
+
 ## Two-Plane Non-Custodial Architecture (How Top Web3 Agents & Desks Operate)
 
 | Plane | Package / Endpoint | Holds Keys? | Role |
