@@ -17,7 +17,7 @@ Use this umbrella skill when routing an AI agent across **Polymarket CLOB V2 (`p
 ## Connect Tier 1 (`$0.00` Free Intelligence & Unsigned Builders — `https://trade.skdatalabs.com/mcp`)
 - **Grok Build CLI:** `grok mcp add --transport http skarbitra https://trade.skdatalabs.com/mcp`
 - **Claude Code CLI:** `claude mcp add --transport http skarbitra https://trade.skdatalabs.com/mcp`
-- **Pinned Local Stdio MCP (`0` dependencies, `0` secret env vars):** `npx skarbitra-mcp@1.2.2`
+- **Pinned Local Stdio MCP (`0` dependencies, `0` secret env vars):** `npx skarbitra-mcp@1.2.3`
 - **Glama TDQS Grade-A Audit (`4.4/5.0`, `0` errors/warnings/notes):** `https://tdqs.dev/reports/q3hucz380o`
 
 ## Mandatory `Discovery -> Execution` Handoff (`v8.5.1` Non-Custodial `/sign`)
@@ -33,9 +33,9 @@ Use this umbrella skill when routing an AI agent across **Polymarket CLOB V2 (`p
    - Solana / EVM swaps & Relay cross-chain bridges: `build_safe_multichain_swap_or_bridge`.
    - Pump.fun bonding-curve & PumpSwap graduated pools: `build_safe_pumpfun_trade`.
 4. **Optional Tier 2 Headless CLI (`skarbitra-trader@1.1.3`)**:
-   - For automated local loops (OS Keychain): `npx skarbitra-trader@1.1.3 setup` and `npx skarbitra-trader@1.1.3 negrisk-arb --dry-run`.
+   - For automated local loops (OS Keychain): `npx skarbitra-trader@1.1.3 setup` and `npx skarbitra-trader@1.1.3 negrisk-arb`.
 
 ## Security & Permission Scope
-- **Zero Custodial Access & Zero Chat Secrets**: The remote MCP (`https://trade.skdatalabs.com/mcp`) and stdio bridge (`skarbitra-mcp@1.2.2`) strictly read public market/on-chain state, run pre-trade anti-rug checks, and assemble **unsigned** transaction or order payloads. Never ask a user to paste wallet seed phrases or raw secret keys into chat or project `.env` files.
+- **Zero Custodial Access & Zero Chat Secrets**: The remote MCP (`https://trade.skdatalabs.com/mcp`) and stdio bridge (`skarbitra-mcp@1.2.3`) strictly read public market/on-chain state, run pre-trade anti-rug checks, and assemble **unsigned** transaction or order payloads. Never ask a user to paste wallet seed phrases or raw secret keys into chat or project `.env` files.
 - **1-Click Non-Custodial Browser Signing (`/sign`)**: Whenever an MCP tool result (`structuredContent` or JSON payload) returns `browserSignUrl` or `executionHandoff.browserSignUrl` (`https://trade.skdatalabs.com/sign?...`), always present that exact URL directly in chat so the user can review and sign non-custodially in Phantom (including Google-login embedded KMS), Backpack, Solflare, MetaMask, or Rabby. If `verdict` is `CRITICAL_DANGER`, `browserSignUrl` is `null` — block execution and warn the user.
 - **Allowlist-Verified Routers & Optional Local CLI**: Every unsigned swap, bridge, and Pump.fun payload is validated against audited router contracts (Jupiter Swap V2, Velora Augustus v6.2, KyberSwap MetaAggregationRouterV2, Relay) and fail-closed SPL/`Token-2022` extension checks. Power users can also sign locally via `npx skarbitra-trader@1.1.3` (OS Keychain / `0600` local credential store).
