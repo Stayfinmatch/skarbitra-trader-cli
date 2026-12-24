@@ -18,6 +18,23 @@
 - **Relay Cross-Chain Bridges & `0 bps` Polygon Polymarket Deposits**: Built on official `@relay-protocol/settlement-sdk@0.0.165` (`getOrderId` / `getOrderV2Id` recomputation + pinned solver signature recovery `0xf70da97812CB96acDF810712Aa562db8dfA3dbEF` + `depositErc20`/`depositNative` calldata decoding + `eth_call` simulation).
 
 <!-- SKDL_TDQS_CLAUDE_PLUGIN_START -->
+<!-- SKDL_TDQS_PLUGIN_START -->
+## Companion Zero-Key MCP Discovery & Grok / Claude Plugin (`skarbitra-mcp@1.2.2` + `/sign`)
+
+Pair `skarbitra-trader` (local OS Keychain / `0600` official-SDK signer) or 1-click browser wallet signing (`https://trade.skdatalabs.com/sign`) with our `0`-dependency, `0`-key intelligence & unsigned-order MCP server (`https://trade.skdatalabs.com/mcp`, `TDQS A 4.4`):
+
+```bash
+grok mcp add --transport http skarbitra https://trade.skdatalabs.com/mcp
+claude mcp add --transport http skarbitra https://trade.skdatalabs.com/mcp
+```
+Or install the full plugin in Grok Build / Claude Code:
+```text
+grok plugin install skarbitra --trust
+/plugin marketplace add Stayfinmatch/polymarket-kalshi-arbitrage-bot-template
+/plugin install skarbitra@skarbitra-marketplace
+```
+<!-- SKDL_TDQS_PLUGIN_END -->
+
 ## Companion Zero-Key MCP Discovery & Claude Code Plugin (`skarbitra-mcp@1.2.2`)
 
 <p><a href="https://glama.ai/mcp/servers/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template"><img width="380" height="200" src="https://glama.ai/mcp/servers/Stayfinmatch/polymarket-kalshi-arbitrage-bot-template/badges/card.svg" alt="SKArbitra Companion MCP — Glama Grade A" /></a></p>

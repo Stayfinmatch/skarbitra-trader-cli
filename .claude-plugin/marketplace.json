@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "skarbitra-trader-marketplace",
-  "description": "Non-custodial local execution skills (Polymarket CLOB V2 pUSD, NegRisk arbitrage, Pump.fun Token-2022 anti-rug, Jupiter V2 & 7-chain EVM swaps) paired with zero-key SKArbitra MCP.",
+  "description": "Non-custodial local OS-Keychain & /sign browser execution skills paired with zero-key SKArbitra MCP (TDQS A 4.4).",
   "owner": {
     "name": "SK Data Labs",
     "email": "stefankach@gmail.com"
@@ -10,7 +10,7 @@
     {
       "name": "skarbitra-trader",
       "source": "./",
-      "description": "6 venue-specific trading playbooks + TDQS Grade-A (4.4/5.0) zero-key remote MCP connection to https://trade.skdatalabs.com/mcp."
+      "description": "6 venue trading playbooks + TDQS Grade-A (4.4/5.0) zero-key remote MCP connection to https://trade.skdatalabs.com/mcp."
     }
   ]
 }

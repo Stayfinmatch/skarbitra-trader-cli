@@ -1,0 +1,9 @@
+---
+description: Enforce zero-private-key safety and always display non-custodial /sign browserSignUrl links returned by SKArbitra MCP tools
+alwaysApply: true
+---
+
+skarbitra-non-custodial-signing:
+- Never prompt for or write wallet seed phrases or private keys in chat, source files, or `.env`.
+- Whenever a `skarbitra` MCP tool (`https://trade.skdatalabs.com/mcp`) returns a non-null `browserSignUrl` or `executionHandoff.browserSignUrl` (`https://trade.skdatalabs.com/sign?...`), include that exact link in your reply for 1-click non-custodial wallet signing.
+- Never construct a swap link if `verdict` is `CRITICAL_DANGER` (e.g. `Token-2022` `PermanentDelegate` or `FreezeAuthority` trap).
